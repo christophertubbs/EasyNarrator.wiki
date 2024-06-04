@@ -67,6 +67,15 @@ Understanding the following will allow for better understanding for the developm
 
 * FreeVC: [paper](https://arxiv.org/abs/2210.15418)
 
+## Spectrogram vs End-to-End
+
+The list above separates spectrogram and End-to-End models. A spectrogram model is simply a stage that is generally part of a three stage cascade model, going from a Text Analysis stage, an Acoustic Modelling stage where the spectrogram model is employed, and finally a vocoder stage where the sound is synthesized from the acoustic modelling. An end-to-end model covers all three stages.
+
 ## Mobile Development
 
 The python version of this will *not* be compatible with mobile devices, but [APKs](https://k2-fsa.github.io/sherpa/onnx/tts/apk.html) with these models are available for use.
+
+## Additional Resources
+
+* [NVIDIA Nemo](https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/tts/intro.html)
+  * Provides useful information in the context of NVIDIA's Nemo AI framework
